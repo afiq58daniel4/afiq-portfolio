@@ -1,0 +1,1 @@
+Upload your CV as Afiq_Daniel_CV.pdf in this folder, or update the CV link in index.html to match your filename.

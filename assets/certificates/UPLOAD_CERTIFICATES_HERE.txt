@@ -1,0 +1,1 @@
+Upload genuine certificate PDFs into this folder. Rename them certificate-01.pdf and certificate-02.pdf, or update the corresponding links in index.html to match your filenames.
